@@ -11,6 +11,8 @@ With superuser permissions.
 
 ## nGest
 
+### Background
+
 **nGest** is a piece of software that enables time-series data to be brought into the ndustrial.io backend in a flexible way. Time-series data is a stream of data points paired with timestamps, although it is not necessary that the data be in time order. 
 
 To understand nGest, it is important to understand two concepts about the backend:
